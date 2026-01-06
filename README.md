@@ -1,16 +1,35 @@
 # ecommerce_project
 
-A new Flutter project.
+# E-commerce Flutter App 
 
-## Getting Started
+A Flutter e-commerce mobile application built as part of the **ITI – Frontend & Cross-Platform Track**. :contentReference[oaicite:1]{index=1}
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+##  Features
+- Browse products & categories
+- Product details page
+- Search products
+- Cart (add/remove/update quantity)
+- Checkout UI flow
+- Clean UI with reusable components
+- State management (BLoC/Cubit)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+**Screens included:**
+- Home
+- Categories
+- Product Details
+- Cart
+---
+## Tech Stack
+- **Flutter / Dart**
+- **State Management:** BLoC / Cubit
+- **Networking:** REST API (Dio/http)
+- **Architecture:** Feature-based structure (recommended)
+
+---
+
+
+
