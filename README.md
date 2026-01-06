@@ -31,5 +31,27 @@ A Flutter e-commerce mobile application built as part of the **ITI – Frontend 
 
 ---
 
+## 🎥 Demo Video
+
+[<img src="assets/screen short/splash.jpeg" width="220" />](https://drive.google.com/file/d/1A4bhv7wd-koFekxIA8WcpiwQPvLeER8H/view?usp=sharing)
+
+---
+
+## 📸 Screenshots
+
+<p float="left">
+  <img src="assets/screen short/splash.jpeg" width="220" />
+  <img src="assets/screen short/signup.jpeg" width="220" />
+  <img src="assets/screen short/login.jpeg" width="220" />
+  <img src="assets/screen short/loading.jpeg" width="220" />
+  <img src="assets/screen short/home.jpeg" width="220" />
+  <img src="assets/screen short/details.jpeg" width="220" />
+  <img src="assets/screen short/cart.jpeg" width="220" />
+  <img src="assets/screen short/profile.jpeg" width="220" />
+  <img src="assets/screen short/logout.jpeg" width="220" />
+</p>
+
+---
+
 
 
